@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-body text-gray-800 antialiased; }
+  h1, h2, h3, h4 { @apply font-heading; }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-gradient-to-r from-violet-bright to-cyan bg-clip-text text-transparent;
+  }
+  .glow-violet {
+    box-shadow: 0 0 60px 0 rgba(124, 58, 237, 0.25);
+  }
+}
