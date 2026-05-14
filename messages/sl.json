@@ -20,7 +20,15 @@
     "stat2": "Dostava",
     "stat2Val": "3 dni",
     "stat3": "SEO",
-    "stat3Val": "Dan 1"
+    "stat3Val": "Dan 1",
+    "previewLabel": "Predogled projekta v živo",
+    "previewTitle": "Premium poslovna spletna stran",
+    "previewStatus": "Po planu",
+    "mockupTitle": "Zasnovano za pretvorbo obiskovalcev v povpraševanja.",
+    "mockupText": "Čist brand sistem, hitre strani in prodajno usmerjene sekcije za vaš trg.",
+    "metricLabel": "Ocena zmogljivosti",
+    "metricValue": "95+",
+    "stackLabel": "Produkcijski stack"
   },
   "proof": {
     "title": "Zaupajo nam mala podjetja v Sloveniji in na Hrvaškem",
@@ -58,8 +66,8 @@
     "viewSite": "Oglejte si →"
   },
   "pricing": {
-    "title": "Cene, ki vas presenetijo",
-    "sub": "Samo danes −60% na oba paketa. Jutri se cena vrne.",
+    "title": "Profesionalni paketi izdelave",
+    "sub": "Transparentne fiksne ponudbe za poslovne spletne strani in custom SaaS produkte.",
     "saleEnds": "Akcija poteče ob polnoči",
     "payment": "50% ob podpisu pogodbe · 50% ob dostavi",
     "popular": "Najbolj priljubljen",
@@ -92,7 +100,28 @@
     "proF6": "Napredna GDPR konfiguracija",
     "proF7": "Blog / novice sekcija",
     "proF8": "Animacije & interaktivnost",
-    "proF9": "Prednostna dostava"
+    "proF9": "Prednostna dostava",
+    "eyebrow": "Paketi",
+    "saasName": "Custom SaaS aplikacija",
+    "saasPrice": "€5.000",
+    "saasBadge": "Novo",
+    "saasMeta": "Deployment v 14 dneh",
+    "saasDesc": "Za ustanovitelje in ekipe, ki potrebujejo produkcijski SaaS MVP, interni portal ali dashboard za stranke — hitro.",
+    "saasCta": "Zgradimo moj SaaS →",
+    "saasF1": "Product discovery delavnica",
+    "saasF2": "Custom SaaS vmesnik",
+    "saasF3": "Avtentikacija uporabnikov",
+    "saasF4": "Baza podatkov & API setup",
+    "saasF5": "Admin dashboard",
+    "saasF6": "Odziven dizajn aplikacije",
+    "saasF7": "Deployment v 14 dneh",
+    "saasF8": "Predaja + izvorna koda",
+    "saasSectionEyebrow": "Custom SaaS app paket",
+    "saasSectionTitle": "Zgradite, lansirajte in deployajte SaaS aplikacijo v 14 dneh.",
+    "saasSectionText": "Fokusiran paket za €5.000 za hitro validacijo ideje: ključni workflowi, profesionalen UI, hosting setup in jasna tehnična predaja.",
+    "saasPriceLabel": "Fiksni paket",
+    "saasDeployValue": "14 dni",
+    "saasDeployLabel": "Deployment"
   },
   "faq": {
     "title": "Pogosta vprašanja",
@@ -134,7 +163,7 @@
     "trust1": "Hosted on Vercel",
     "trust2": "Built with Next.js",
     "trust3": "SEO optimizirano",
-    "trust4": "Dostava v 3 dneh",
+    "trust4": "14 dni SaaS deployment",
     "legal": "© 2025 Futurecode.si · Vse pravice pridržane",
     "privacy": "Zasebnost",
     "cookies": "Piškotki"
