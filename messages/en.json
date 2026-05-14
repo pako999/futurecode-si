@@ -20,7 +20,15 @@
     "stat2": "Delivery",
     "stat2Val": "3 days",
     "stat3": "SEO",
-    "stat3Val": "Day 1"
+    "stat3Val": "Day 1",
+    "previewLabel": "Live project preview",
+    "previewTitle": "Premium business website",
+    "previewStatus": "On track",
+    "mockupTitle": "Designed to convert visitors into enquiries.",
+    "mockupText": "A clean brand system, fast pages and conversion-focused sections tailored to your market.",
+    "metricLabel": "Performance score",
+    "metricValue": "95+",
+    "stackLabel": "Production stack"
   },
   "proof": {
     "title": "Trusted by small businesses in Slovenia and Croatia",
@@ -58,8 +66,8 @@
     "viewSite": "View site →"
   },
   "pricing": {
-    "title": "Prices that surprise you",
-    "sub": "Today only −60% on both packages. Tomorrow the price returns.",
+    "title": "Professional build packages",
+    "sub": "Transparent fixed-price offers for business websites and custom SaaS products.",
     "saleEnds": "Sale ends at midnight",
     "payment": "50% on contract signing · 50% on delivery",
     "popular": "Most popular",
@@ -92,7 +100,28 @@
     "proF6": "Advanced GDPR setup",
     "proF7": "Blog / news section",
     "proF8": "Animations & interactivity",
-    "proF9": "Priority delivery"
+    "proF9": "Priority delivery",
+    "eyebrow": "Packages",
+    "saasName": "Custom SaaS App",
+    "saasPrice": "€5,000",
+    "saasBadge": "New",
+    "saasMeta": "14-day deployment",
+    "saasDesc": "For founders and teams that need a production-ready SaaS MVP, internal portal or client dashboard built fast.",
+    "saasCta": "Build my SaaS →",
+    "saasF1": "Product discovery session",
+    "saasF2": "Custom SaaS interface",
+    "saasF3": "User authentication",
+    "saasF4": "Database & API setup",
+    "saasF5": "Admin dashboard",
+    "saasF6": "Responsive app design",
+    "saasF7": "Deployment in 14 days",
+    "saasF8": "Handover + source code",
+    "saasSectionEyebrow": "Custom SaaS app package",
+    "saasSectionTitle": "Build, launch and deploy your SaaS app in 14 days.",
+    "saasSectionText": "A focused €5,000 package for validating an idea quickly: core workflows, polished UI, hosting setup and a clean technical handover.",
+    "saasPriceLabel": "Fixed package",
+    "saasDeployValue": "14 days",
+    "saasDeployLabel": "Deployment"
   },
   "faq": {
     "title": "Frequently Asked Questions",
@@ -134,7 +163,7 @@
     "trust1": "Hosted on Vercel",
     "trust2": "Built with Next.js",
     "trust3": "SEO optimised",
-    "trust4": "3-day delivery",
+    "trust4": "14-day SaaS deployment",
     "legal": "© 2025 Futurecode.si · All rights reserved",
     "privacy": "Privacy",
     "cookies": "Cookies"

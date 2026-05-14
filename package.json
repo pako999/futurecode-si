@@ -6,7 +6,9 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "preview": "next dev --turbopack",
+    "preview:screenshot": "npx --yes playwright screenshot --full-page http://localhost:3000/en ./futurecode-preview-full-en.png"
   },
   "dependencies": {
     "next": "^15.1.0",
